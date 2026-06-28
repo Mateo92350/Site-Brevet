@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#14264a">
+  <meta name="description" content="Réviser le Brevet : tout le programme d'Histoire, de Géographie et d'EMC de 3e. Fiches, quiz expliqués, flashcards et vidéos Lumni.">
+  <title>Réviser le Brevet — Histoire · Géographie · EMC (3e)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260628-2">
+  <script src="content.js?v=20260628-2" defer></script>
+  <script src="script.js?v=20260628-2" defer></script>
+</head>
+<body>
+  <div class="page">
+    <!-- ============ BARRE DE NAVIGATION ============ -->
+    <header class="topbar">
+      <a class="brand" href="#" data-nav="accueil">
+        <span class="brand-mark">B</span>
+        <span class="brand-text">
+          <strong>Réviser le Brevet</strong>
+          <small>Histoire · Géo · EMC — 3<sup>e</sup></small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <button class="nav-link active" data-nav="accueil" type="button">Accueil</button>
+        <button class="nav-link" data-nav="histoire" type="button">Histoire</button>
+        <button class="nav-link" data-nav="geo" type="button">Géographie</button>
+        <button class="nav-link" data-nav="emc" type="button">EMC</button>
+        <button class="nav-link" data-nav="quiz" type="button">Quiz</button>
+        <button class="nav-link" data-nav="flashcards" type="button">Flashcards</button>
+        <button class="nav-link" data-nav="videos" type="button">Vidéos</button>
+      </nav>
+
+      <div class="topbar-tools">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le thème clair/sombre" title="Mode clair / sombre">
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ ACCUEIL ============ -->
+      <section class="view active" id="view-accueil">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Brevet 3<sup>e</sup> · Histoire-Géographie-EMC</p>
+            <h1>Révise <span class="accent">tout ton programme</span> et comprends vraiment</h1>
+            <p class="lead">
+              Les 22 chapitres d'Histoire, de Géographie et d'EMC réunis : des fiches claires, un quiz
+              qui <strong>explique chaque réponse</strong>, des flashcards et des <strong>vidéos Lumni</strong>
+              pour chaque thème.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-nav="histoire" type="button">Commencer à réviser</button>
+              <button class="btn btn-ghost" data-nav="quiz" type="button">Faire un quiz</button>
+            </div>
+            <div class="hero-stats">
+              <div><strong>22</strong><span>chapitres</span></div>
+              <div><strong>3</strong><span>matières</span></div>
+              <div><strong id="stat-questions">0</strong><span>questions</span></div>
+              <div><strong id="stat-videos">0</strong><span>vidéos</span></div>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Méthode de révision">
+            <h2>Comment réviser ?</h2>
+            <ol class="method-list">
+              <li><span>1</span><div><strong>Je lis la fiche</strong><p>Le résumé, les notions et le « pourquoi ».</p></div></li>
+              <li><span>2</span><div><strong>Je regarde la vidéo</strong><p>Une vidéo Lumni par chapitre.</p></div></li>
+              <li><span>3</span><div><strong>Je m'entraîne</strong><p>Le quiz corrige et explique.</p></div></li>
+              <li><span>4</span><div><strong>Je mémorise</strong><p>Les flashcards pour le vocabulaire.</p></div></li>
+            </ol>
+          </aside>
+        </div>
+
+        <h2 class="section-title">Les 3 matières</h2>
+        <div class="subject-grid" id="subject-grid"><!-- JS --></div>
+
+        <h2 class="section-title">Outils de révision</h2>
+        <div class="home-grid" id="tools-grid"><!-- JS --></div>
+
+        <div class="callout">
+          <div class="callout-icon" aria-hidden="true">★</div>
+          <div>
+            <strong>Le réflexe Brevet :</strong> au contrôle, on attend que tu saches <em>expliquer</em> et
+            <em>relier</em> les faits, pas seulement réciter des dates. Chaque fiche se termine par un encadré
+            « pourquoi c'est important », et chaque réponse du quiz est justifiée.
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HISTOIRE ============ -->
+      <section class="view" id="view-histoire">
+        <div class="view-head">
+          <p class="eyebrow">Histoire — 3<sup>e</sup></p>
+          <h2>Le monde de 1914 à nos jours</h2>
+          <p class="view-sub">11 chapitres. Clique sur un titre pour dérouler la fiche : résumé, dates clés, notions, le « pourquoi » et la vidéo.</p>
+          <button class="btn btn-primary btn-sm" data-quiz-scope="histoire" type="button">🎯 Quiz : tout l'Histoire</button>
+        </div>
+        <div class="chapters" id="histoire-chapters"><!-- JS --></div>
+      </section>
+
+      <!-- ============ GÉOGRAPHIE ============ -->
+      <section class="view" id="view-geo">
+        <div class="view-head">
+          <p class="eyebrow">Géographie — 3<sup>e</sup></p>
+          <h2>La France et l'Europe dans le monde</h2>
+          <p class="view-sub">7 chapitres sur les territoires français, leur aménagement et leur place dans la mondialisation.</p>
+          <button class="btn btn-primary btn-sm" data-quiz-scope="geo" type="button">🎯 Quiz : toute la Géo</button>
+        </div>
+        <div class="chapters" id="geo-chapters"><!-- JS --></div>
+      </section>
+
+      <!-- ============ EMC ============ -->
+      <section class="view" id="view-emc">
+        <div class="view-head">
+          <p class="eyebrow">EMC — 3<sup>e</sup></p>
+          <h2>Citoyenneté, laïcité, engagement, Défense</h2>
+          <p class="view-sub">L'Enseignement Moral et Civique : les droits, les devoirs et les valeurs de la République.</p>
+          <button class="btn btn-primary btn-sm" data-quiz-scope="emc" type="button">🎯 Quiz : tout l'EMC</button>
+        </div>
+        <div class="chapters" id="emc-chapters"><!-- JS --></div>
+      </section>
+
+      <!-- ============ QUIZ ============ -->
+      <section class="view" id="view-quiz">
+        <!-- Étape 1 : choix -->
+        <div class="quiz-stage active" id="quiz-setup">
+          <div class="view-head">
+            <p class="eyebrow">Quiz d'entraînement</p>
+            <h2>Sur quoi veux-tu t'entraîner ?</h2>
+            <p class="view-sub">De vraies questions de compréhension, avec une explication après chaque réponse. Ton meilleur score est enregistré.</p>
+          </div>
+
+          <div class="quiz-quick">
+            <button class="quick-card quick-defi" data-quiz-scope="all" type="button">
+              <span class="quick-emoji">🏆</span>
+              <span><strong>Mode défi</strong><small>20 questions tirées de tout le programme</small></span>
+            </button>
+            <button class="quick-card" data-quiz-scope="histoire" type="button"><span class="quick-emoji">📜</span><span><strong>Tout l'Histoire</strong><small>11 chapitres</small></span></button>
+            <button class="quick-card" data-quiz-scope="geo" type="button"><span class="quick-emoji">🗺️</span><span><strong>Toute la Géo</strong><small>7 chapitres</small></span></button>
+            <button class="quick-card" data-quiz-scope="emc" type="button"><span class="quick-emoji">⚖️</span><span><strong>Tout l'EMC</strong><small>4 chapitres</small></span></button>
+          </div>
+
+          <h3 class="quiz-sub-title">…ou un chapitre précis</h3>
+          <div class="quiz-filter" id="quiz-filter">
+            <button class="filter-pill active" data-filter="all" type="button">Tout</button>
+            <button class="filter-pill" data-filter="histoire" type="button">Histoire</button>
+            <button class="filter-pill" data-filter="geo" type="button">Géographie</button>
+            <button class="filter-pill" data-filter="emc" type="button">EMC</button>
+          </div>
+          <div class="category-grid" id="category-grid"><!-- JS --></div>
+
+          <label class="switch">
+            <input type="checkbox" id="opt-timer">
+            <span class="switch-track"></span>
+            <span class="switch-label">Mode chrono ⏱ (afficher le temps)</span>
+          </label>
+        </div>
+
+        <!-- Étape 2 : jeu -->
+        <div class="quiz-stage" id="quiz-play">
+          <div class="quiz-topbar">
+            <button class="btn btn-mini" id="quit-button" type="button">← Retour</button>
+            <div class="quiz-meta">
+              <span class="chip" id="quiz-category-chip">Catégorie</span>
+              <span class="chip chip-timer" id="timer-chip" hidden>⏱ 00:00</span>
+            </div>
+            <div class="quiz-counters">
+              <div class="counter"><span>Score</span><strong id="live-score">0</strong></div>
+              <div class="counter"><span>Série</span><strong id="streak">🔥 0</strong></div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="progress-info">
+              <span id="progress-text">Question 1 / 10</span>
+              <span id="progress-percent">0 %</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          </div>
+
+          <article class="question-card">
+            <p class="question-tag" id="question-tag">Comprendre</p>
+            <h3 id="question-text">Question</h3>
+            <div class="answers" id="answers-grid"></div>
+            <div class="feedback" id="feedback" aria-live="polite"></div>
+            <div class="question-foot">
+              <span class="kbd-hint">Touches <kbd>1</kbd>–<kbd>4</kbd> pour répondre, <kbd>Entrée</kbd> pour continuer.</span>
+              <button class="btn btn-primary" id="next-button" type="button" disabled>Question suivante →</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Étape 3 : résultats -->
+        <div class="quiz-stage" id="quiz-result">
+          <article class="result-card">
+            <p class="eyebrow">Résultat</p>
+            <div class="result-ring" id="result-ring">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+                <circle class="ring-fg" id="ring-fg" cx="60" cy="60" r="52"></circle>
+              </svg>
+              <div class="result-percent" id="result-percent">0 %</div>
+            </div>
+            <h2 id="result-message">Bravo</h2>
+            <p id="result-detail">Détail du score</p>
+            <p class="result-best" id="result-best"></p>
+            <div class="result-actions">
+              <button class="btn btn-primary" id="restart-button" type="button">Recommencer</button>
+              <button class="btn btn-ghost" id="change-category-button" type="button">Autre quiz</button>
+            </div>
+            <div class="review-block" id="review-block" hidden>
+              <h3>À revoir</h3>
+              <div class="review-list" id="review-list"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ FLASHCARDS ============ -->
+      <section class="view" id="view-flashcards">
+        <div class="view-head">
+          <p class="eyebrow">Flashcards</p>
+          <h2>Mémoriser le vocabulaire</h2>
+          <p class="view-sub">Lis la notion, devine la définition, puis clique sur la carte pour vérifier. Filtre par matière si tu veux.</p>
+        </div>
+        <div class="quiz-filter" id="flash-filter">
+          <button class="filter-pill active" data-flash="all" type="button">Tout</button>
+          <button class="filter-pill" data-flash="histoire" type="button">Histoire</button>
+          <button class="filter-pill" data-flash="geo" type="button">Géographie</button>
+          <button class="filter-pill" data-flash="emc" type="button">EMC</button>
+        </div>
+        <div class="flash-toolbar">
+          <button class="btn btn-mini" id="flash-prev" type="button">← Précédente</button>
+          <span class="flash-count" id="flash-count">1 / 1</span>
+          <button class="btn btn-mini" id="flash-next" type="button">Suivante →</button>
+          <button class="btn btn-mini" id="flash-shuffle" type="button">🔀 Mélanger</button>
+        </div>
+        <div class="flash-stage">
+          <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Carte de révision, cliquer pour retourner">
+            <div class="flash-face flash-front">
+              <span class="flash-label" id="flash-cat">Notion</span>
+              <p id="flash-front-text">—</p>
+              <small>Clique pour voir la définition</small>
+            </div>
+            <div class="flash-face flash-back">
+              <span class="flash-label">Définition</span>
+              <p id="flash-back-text">—</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIDÉOS ============ -->
+      <section class="view" id="view-videos">
+        <div class="view-head">
+          <p class="eyebrow">Vidéos pédagogiques</p>
+          <h2>Comprendre en images</h2>
+          <p class="view-sub">Vidéos fiables : <strong>Lumni</strong> (« La Grande Explication », « 1 jour 1 question »), C'est pas sorcier, Les Bons Profs. Clique pour ouvrir.</p>
+        </div>
+        <div class="quiz-filter" id="video-filter">
+          <button class="filter-pill active" data-video="all" type="button">Tout</button>
+          <button class="filter-pill" data-video="histoire" type="button">Histoire</button>
+          <button class="filter-pill" data-video="geo" type="button">Géographie</button>
+          <button class="filter-pill" data-video="emc" type="button">EMC</button>
+        </div>
+        <div class="video-grid" id="video-grid"><!-- JS --></div>
+        <p class="lumni-note">Tu peux aussi explorer toutes les vidéos sur <a href="https://www.lumni.fr/college/troisieme/histoire" target="_blank" rel="noopener">Lumni — Histoire 3<sup>e</sup></a>, <a href="https://www.lumni.fr/college/troisieme/geographie" target="_blank" rel="noopener">Géographie 3<sup>e</sup></a> et <a href="https://www.lumni.fr/college/troisieme/enseignement-moral-et-civique" target="_blank" rel="noopener">EMC 3<sup>e</sup></a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Réviser le Brevet.</strong> Outil de révision d'Histoire-Géographie-EMC (3<sup>e</sup>).</p>
+      <p class="footer-note">Les vidéos renvoient vers leurs auteurs (Lumni / France tv, C'est pas sorcier, Les Bons Profs). Résumés de cours synthétisés pour la révision.</p>
+    </footer>
+  </div>
+</body>
+</html>
